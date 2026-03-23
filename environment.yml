@@ -1,0 +1,16 @@
+name: sd_train
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - torch
+    - torchvision
+    - diffusers
+    - accelerate
+    - transformers
+    - xformers
+    - ipykernel
